@@ -2,7 +2,7 @@ export const config = {
   runtime: 'edge',
 };
 
-const TARGET_HOST = 'https://domain.ru';
+const TARGET_HOST = 'https://rutracker.org';
 
 export default async function handler(request) {
   const url = new URL(request.url);
